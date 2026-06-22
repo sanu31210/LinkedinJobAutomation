@@ -2,6 +2,26 @@
 setup_scheduler.py — Register LinkedIn Scraper as Windows Scheduled Task
 Run once:
     python setup_scheduler.py
+
+# Creating Task
+
+schtasks /create /tn LinkedInJobScraper_9AM /tr "\"$(Get-Command python).Source\" \"$(Resolve-Path scripts\LinkedInScrapper.py)\"" /sc daily /st 09:00 /f
+schtasks /create /tn LinkedInJobScraper_12PM /tr "\"$(Get-Command python).Source\" \"$(Resolve-Path scripts\LinkedInScrapper.py)\"" /sc daily /st 12:00 /f
+schtasks /create /tn LinkedInJobScraper_6PM /tr "\"$(Get-Command python).Source\" \"$(Resolve-Path scripts\LinkedInScrapper.py)\"" /sc daily /st 18:00 /f
+
+# Disable Task
+
+schtasks /change /tn LinkedInJobScraper_9AM /disable
+schtasks /change /tn LinkedInJobScraper_12PM /disable
+schtasks /change /tn LinkedInJobScraper_6PM /disable
+
+# Delete Task
+
+schtasks /delete /tn LinkedInJobScraper_9AM /f
+schtasks /delete /tn LinkedInJobScraper_12PM /f
+schtasks /delete /tn LinkedInJobScraper_6PM /f
+
+
 """
 import subprocess, sys
 from pathlib import Path
