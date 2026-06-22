@@ -1,0 +1,6 @@
+2026/05/29-10:59:05.365 579c Reusing MANIFEST D:\LinkedInJobAutomation\chrome_profile\Default\Local Storage\leveldb/MANIFEST-000001
+2026/05/29-10:59:05.374 579c Recovering log #115
+2026/05/29-10:59:05.376 579c Reusing old log D:\LinkedInJobAutomation\chrome_profile\Default\Local Storage\leveldb/000115.log 
+2026/05/29-11:35:07.673 57a8 Level-0 table #120: started
+2026/05/29-11:35:07.681 57a8 Level-0 table #120: 31314 bytes OK
+2026/05/29-11:35:07.683 57a8 Delete type=0 #115
