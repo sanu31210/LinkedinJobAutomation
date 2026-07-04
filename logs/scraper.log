@@ -19227,3 +19227,56 @@ Call log:
 2026-05-29 11:44:52  
 =======================================================
 2026-05-29 11:44:52  Done. Total posts tracked: 2657
+2026-07-04 15:47:01  =======================================================
+2026-07-04 15:47:01  Run started  |  2026-07-04 15:47:01
+2026-07-04 15:47:01  Roles        :  fullstack_developer
+2026-07-04 15:47:01  Date filter  :  past-24h
+2026-07-04 15:47:05  Gmail not authorized. Run:  python linkedin_scraper.py --setup-gmail
+2026-07-04 15:47:39  Session check → ✅ logged in
+2026-07-04 15:47:41  
+─── fullstack_developer ───────────────────────────────
+2026-07-04 15:47:41    Search phrases: Fullstack Developer fresher hiring, MERN Stack OR MEAN Stack fresherReact Developer fresher hiring
+2026-07-04 15:47:41  Scraping 'Fullstack Developer fresher hiring'...
+2026-07-04 15:48:10    Page loaded: https://www.linkedin.com/search/results/content/?keywords=Fullstack%20Developer%...
+2026-07-04 15:48:12    Found 9 listitem elements
+2026-07-04 15:48:12    Selector: [role='listitem'] (9 elements)
+2026-07-04 15:48:13    After load: 9 new posts
+2026-07-04 15:48:21    Scroll 1/20: +9 (total: 18)
+2026-07-04 15:48:27    Scroll 2/20: +9 (total: 27)
+2026-07-04 15:48:33    Scroll 3/20: +9 (total: 36)
+2026-07-04 15:48:39    Scroll 4/20: +9 (total: 45)
+2026-07-04 15:48:48    Scroll 5/20: +9 (total: 54)
+2026-07-04 15:48:54    Scroll 6/20: +9 (total: 63)
+2026-07-04 15:49:01    Scroll 7/20: +9 (total: 72)
+2026-07-04 15:49:07    Scroll 8/20: +9 (total: 81)
+2026-07-04 15:49:13    Scroll 9/20: +9 (total: 90)
+2026-07-04 15:49:19    Scroll 10/20: +9 (total: 99)
+2026-07-04 15:49:25    Scroll 11/20: +9 (total: 108)
+2026-07-04 15:49:31    Scroll 12/20: +9 (total: 117)
+2026-07-04 15:49:37    Scroll 13/20: +9 (total: 126)
+2026-07-04 15:49:43    Scroll 14/20: +9 (total: 135)
+2026-07-04 15:49:49    Scroll 15/20: +9 (total: 144)
+2026-07-04 15:49:55    Scroll 16/20: +9 (total: 153)
+2026-07-04 15:50:01    Scroll 17/20: +9 (total: 162)
+2026-07-04 15:50:07    Scroll 18/20: +9 (total: 171)
+2026-07-04 15:50:13    Scroll 19/20: +9 (total: 180)
+2026-07-04 15:50:19    Scroll 20/20: +9 (total: 189)
+2026-07-04 15:50:23  Scraping 'MERN Stack OR MEAN Stack fresherReact Developer fresher hiring'...
+2026-07-04 15:50:52    Page loaded: https://www.linkedin.com/search/results/content/?keywords=MERN%20Stack%20OR%20ME...
+2026-07-04 15:50:52    Found 12 listitem elements
+2026-07-04 15:50:52    Selector: [role='listitem'] (12 elements)
+2026-07-04 15:50:53    After load: 12 new posts
+2026-07-04 15:51:00    Scroll 1/20: +12 (total: 24)
+2026-07-04 15:51:06    Scroll 2/20: +12 (total: 36)
+2026-07-04 15:51:12    Scroll 3/20: +12 (total: 48)
+2026-07-04 15:51:20    Scroll 4/20: +12 (total: 60)
+2026-07-04 15:51:26    Scroll 5/20: +12 (total: 72)
+2026-07-04 15:51:32    Scroll 6/20: +12 (total: 84)
+2026-07-04 15:51:38    Scroll 7/20: +12 (total: 96)
+2026-07-04 15:51:44    Scroll 8/20: +12 (total: 108)
+2026-07-04 15:51:51    Scroll 9/20: +12 (total: 120)
+2026-07-04 15:51:57    Scroll 10/20: +12 (total: 132)
+2026-07-04 15:52:03    Scroll 11/20: +12 (total: 144)
+2026-07-04 15:52:09    Scroll 12/20: +12 (total: 156)
+2026-07-04 15:52:16    Scroll 13/20: +12 (total: 168)
+2026-07-04 15:52:22    Scroll 14/20: +12 (total: 180)

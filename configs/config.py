@@ -23,26 +23,19 @@ EMAILED_FILE = STATE_DIR / "emailed_posts.json"
 CREDENTIALS_FILE = CREDENTIALS_DIR / "gmail_credentials.json"
 TOKEN_FILE = CREDENTIALS_DIR / "gmail_token.json"
 LOG_FILE = LOG_DIR / "scraper.log"
-RESUME_PATH = DATA_DIR / "Sakshi_Priya_Shrivastava_Resume_PM.pdf"
+RESUME_PATH = DATA_DIR / "Rishabh_Shrivastava_FullStackDeveloper_Resume.pdf"
 
 ROLE_CSVS = {
-    "project_manager": OUTPUT_DIR / "linkedin_project_manager.csv",
-    "business_analyst": OUTPUT_DIR / "linkedin_business_analyst.csv",
-    "scrum_master": OUTPUT_DIR / "linkedin_scrum_master.csv",
-    "project_coordinator": OUTPUT_DIR / "linkedin_project_coordinator.csv",
+    "fullstack_developer": OUTPUT_DIR / "linkedin_fullstack_developer.csv",
 }
 
 # Updated the resume path for the Scrum Master role
 RESUME_PATHS = {
-    "scrum_master": DATA_DIR / "Sakshi_Priya_Shrivastava_ScrumMaster_Resume.pdf",
-    "remote_scrum_master": DATA_DIR / "Sakshi_Priya_Shrivastava_ScrumMaster_Resume.pdf",
-    "business_analyst": DATA_DIR / "Sakshi_Priya_Shrivastava_Resume_BA.pdf",
-    "remote_business_analyst": DATA_DIR / "Sakshi_Priya_Shrivastava_Resume_BA.pdf",
-    "default": RESUME_PATH,
+    "fullstack_developer": DATA_DIR / "Rishabh_Shrivastava_FullStackDeveloper_Resume.pdf",
 }
 
 # Optional legacy config used by older scripts
-GMAIL_ADDRESS = "sakshipriya2726@gmail.com"
+GMAIL_ADDRESS = "rishabhshrivastava1032@gmail.com"
 GMAIL_APP_PASS = ""
 EMAIL_SUBJECT = "Application for {role} Role – {your_name}"
 EMAIL_BODY = "Hi,\n\nI came across your LinkedIn post looking for a {role} role and I'd love to be considered for the opportunity.\n\nBest regards,\n{your_name}\n{your_email}\n"
@@ -56,80 +49,44 @@ GMAIL_SCOPES = ["https://www.googleapis.com/auth/gmail.compose"]
 # ─────────────────────────────────────────────────────────────────────────────
 # Personal details
 # ─────────────────────────────────────────────────────────────────────────────
-YOUR_NAME = "Sakshi Priya Shrivastava"
-YOUR_EMAIL = "sakshipriya2726@gmail.com"
-YOUR_PHONE = "+91-7509311969"
+YOUR_NAME = "Rishabh Shrivastava"
+YOUR_EMAIL = "rishabhshrivastava1032@gmail.com"
+YOUR_PHONE = "+91-7447019946"
 
 # ─────────────────────────────────────────────────────────────────────────────
 # LinkedIn scraper configuration
 # ─────────────────────────────────────────────────────────────────────────────
 DATE_FILTER = "past-24h"      # "past-24h" or "past-week"
-MAX_SCROLLS = 12
+MAX_SCROLLS = 20
 CHROME_PATH = r"C:\Program Files\Google\Chrome\Application\chrome.exe"
-TOP_EMAILS_PER_ROLE = 20
+TOP_EMAILS_PER_ROLE = 40
 ROLES = {
-    "project_manager": [
-        "hiring for IT project manager",
-        "looking for IT project manager",
-        "IT project manager opening",
-        "need a IT project manager",
+    "fullstack_developer": [
+        "Fullstack Developer fresher hiring",
+        "MERN Stack OR MEAN Stack fresher"
+        "React Developer fresher hiring"
 
-    ],
-   
-    "business_analyst": [
-        "hiring for IT business analyst",
-        "looking for IT business analyst",
-        "IT business analyst opening",
-        "need a IT business analyst",
-    ],
-    "scrum_master": [
-        "hiring for IT scrum master",
-        "looking for IT scrum master",
-        "IT scrum master opening",
-        "need a IT scrum master",
-        "looking for IT agile coach",
-    ],
-
-
-
-    "remote_project_manager": [
-        "hiring for IT project manager remote",
-        "looking for IT project manager remote",
-        "IT project manager opening remote",
-        "need a IT project manager remote",
-    ],
-     
-    "remote_business_analyst": [
-        "hiring for IT business analyst remote",
-        "looking for IT business analyst remote",
-        "IT business analyst opening remote",
-        "need a IT business analyst remote",
-    ],
-    "remote_scrum_master": [
-        "hiring for IT scrum master remote",
-        "looking for IT scrum master remote",
-        "IT scrum master opening remote",
-        "need a IT scrum master remote",
-        "looking for IT agile coach remote",
-    ],
+    ]
 }
 
 EMAIL_TEMPLATES = {
-    "project_manager": {
-        "subject": "Application for Project Manager Role – {name}",
+    "fullstack_developer": {
+        "subject": "Application for Fullstack Developer Role – {name}",
         "body": """Dear Hiring Team,
 
-I came across your LinkedIn post regarding the Project Manager opening and I am very interested in this opportunity.
+I came across your LinkedIn post regarding the Fullstack Developer opening and I am very interested in this opportunity.
 
-With proven experience in end-to-end project delivery, stakeholder management, and cross-functional team leadership, I am confident I can contribute meaningfully to your organization.
+I have hands-on experience building end-to-end web applications using the MERN stack (MongoDB, Express.js, React.js, Node.js), with a solid understanding of RESTful APIs, database design, and responsive UI development.
 
 Key highlights:
-• Experienced in Agile, Scrum, and Waterfall methodologies
-• Strong track record of delivering projects on time and within budget
-• Excellent communication and stakeholder management skills
-• Certified ScrumMaster (CSM) certified with strong Agile delivery expertise
+- Proficient in front-end development using React.js, JavaScript (ES6+), HTML5, and CSS3
+- Experience building RESTful APIs and backend services with Node.js and Express.js
+- Familiar with MongoDB for database design and management
+- Basic understanding of AI/ML concepts and hands-on experience integrating AI APIs (e.g., OpenAI/Gemini) into web applications
+- Strong understanding of Git version control and collaborative development workflows
+- Quick learner with a strong foundation in data structures, algorithms, and problem-solving
 
-I have attached my resume for your review. I would love the opportunity to discuss how my background aligns with your requirements.
+I have attached my resume for your review. I would love the opportunity to discuss how my skills align with your requirements.
 
 Best regards,
 {name}

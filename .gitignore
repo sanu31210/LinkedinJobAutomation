@@ -1,0 +1,16 @@
+# Ignore browser user profile data and runtime state
+chrome_profile/
+
+# Ignore generated Python caches and logs
+__pycache__/
+*.py[cod]
+logs/
+output/
+state/
+
+# Ignore Gmail credentials and tokens
+creds/gmail_token.json
+
+# Ignore system files
+.DS_Store
+Thumbs.db
