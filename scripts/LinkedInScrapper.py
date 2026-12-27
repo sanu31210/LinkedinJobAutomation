@@ -225,7 +225,7 @@ def get_gmail_service():
     from googleapiclient.discovery import build
 
     if not TOKEN_FILE.exists():
-        log.error("Gmail not authorized. Run:  python linkedin_scraper.py --setup-gmail")
+        log.error("Gmail not authorized. Run:  python LinkedInScrapper.py --setup-gmail")
         return None
 
     creds = Credentials.from_authorized_user_file(
@@ -541,7 +541,7 @@ def build_mime(role_key: str, bcc_list: list) -> MIMEMultipart:
     msg.attach(MIMEText(body, "plain"))
 
     # Updated to use role-specific resume paths
-    RESUME_PATH = RESUME_PATHS.get(role_key, RESUME_PATHS["default"])
+    RESUME_PATH = RESUME_PATHS.get(role_key, config.RESUME_PATHS)
 
     if Path(RESUME_PATH).exists():
         with open(RESUME_PATH, "rb") as f:
